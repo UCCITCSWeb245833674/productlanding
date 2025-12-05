@@ -1,0 +1,114 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    color: #333;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+#header-img {
+    height: 50px;
+}
+
+#nav-bar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+#nav-bar li {
+    margin-right: 20px;
+}
+
+#nav-bar .nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+#nav-bar .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Section Styles */
+section {
+    padding: 80px 20px 20px; /* Padding top to compensate for the fixed header */
+    text-align: center;
+}
+
+#features {
+    background-color: #f4f4f4;
+}
+
+#video {
+    background-color: #eee;
+}
+
+#form {
+    background-color: #d9f7be;
+}
+
+input[type="email"] {
+    padding: 10px;
+    font-size: 1rem;
+    margin: 10px 0;
+    width: 80%;
+    max-width: 400px;
+}
+
+input[type="submit"] {
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #444;
+}
+
+/* Media Query for Smaller Screens */
+@media screen and (max-width: 768px) {
+    #header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #nav-bar ul {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    #nav-bar li {
+        margin: 10px 0;
+    }
+
+    input[type="email"], input[type="submit"] {
+        width: 100%;
+    }
+}
